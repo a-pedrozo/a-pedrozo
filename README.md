@@ -2,7 +2,7 @@
 <hr>
 <h3 align="center">Software Developer</h3>
 
-- [HTML CSS Certification](a-pedrozo/HTML%20CSS%20Certification.pdf) (7/26/2025)
+- [HTML CSS Certification](HTML CSS Certification.pdf) (7/26/2025)
 - [MySQL Backend Developer Certification](a-pedrozo/MySQL%20Backend%20Developer%20Certification.pdf) (8/12/2025)
 - [JavaScript Certification](a-pedrozo/JavaScript%20Certification.pdf) (9/13/2025)
 - [ReactJS Framework Developer Certification](a-pedrozo/ReactJS%20Framework%20Developer%20Certification.pdf) (10/11/2025)
